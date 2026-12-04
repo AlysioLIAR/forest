@@ -1,0 +1,36 @@
+\title{ Blog }
+\put\transclude/numbered{false}
+
+\subtree[blog-upcoming]{ \title{ Things I want to write about. }
+  \p{ Here is an unordered, non-exhaustive list of things I'd like to write more about on this website in the future.
+  }
+  \ul{
+    \li{
+      What's the best posture to have when faced with clearly established problems to have the most positive impact in the least unethical way possible? 
+      Here are some specific examples: 
+      \ol{
+        \li{ 
+          What's the least unethical way to use LLMs? Isn't there some active millitant action in buying hardware and using open-weight models as an act of resistance towards cloud-based, token-renting companies who are responsible for the massive data center production and the plethora of middle fingers Sillicon Valley billionaires are giving to public powers, researchers, ...? 
+        }
+        \li{
+          Isn't there merit in becoming a teacher in public education \em{precisely because} there are institutional issues and because the typical teacher will overall contribute more harm than good to kids, in an attempt to actually be better than that and help kids get the most out of their school experience? 
+        }
+      }
+      Certainly these thoughts come with some amount of optimism/idealism, but that's fine. I just want to start having some coherent chains of thoughts on the matter. 
+      \ul{
+        \li{
+          Along similar lines as above: Is there a version (possibly quite revised) of the [effective altruism](https://en.wikipedia.org/wiki/Effective_altruism) philosophy that could be ethically sane? 
+          In particular, of course, I don't think that the pursuit of deranged utopic ideologies, or that doing very obviously harmful things with "positive EV", are good.
+          I also don't think that complete impartiality and aim for global impact are either achievable at the individual's level, nor desirable in most cases even at the group level.
+        }
+      }
+    }
+    \li{ What the heck is [a type](https://en.wikipedia.org/wiki/Type_theory)?
+    }
+  }
+}
+
+\subtree{ \title{ Articles. }
+  \p{\em{(Empty.)}}
+}
+

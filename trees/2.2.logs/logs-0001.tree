@@ -1,0 +1,20 @@
+\date{2026-11-22T15:50:09Z}
+\title{Ready, Set, Go!}
+\author{thibaudraymond}
+\parent{logs}
+\put\transclude/numbered{false}
+
+\subtree{ \title{ Sunday. }
+  \p{
+    Today, I downloaded [Forester](https://www.forester-notes.org) and started organising my new digital forest.
+    Here are my first thoughts: 
+  }
+  \ul{ 
+    \li{ I'd say the tool feels rather nice to use. 
+      I love the simplicity on the user side.
+    } 
+    \li{ However, I know it's very powerful under the hood and will let me do very expressive stuff after I get more used to it and populate my forest with more content.
+    }
+  }
+}
+
