@@ -1,0 +1,29 @@
+\date{2026-12-10T03:24:32Z}
+\title{Caught the flu, I guess...}
+\author{thibaudraymond}
+\parent{logs}
+\put\transclude/numbered{false}
+
+% ------------------------------------------------------------------------------------ % 
+
+\subtree{ \title{ Thusday. }
+  \p{
+    This sickness is really annoying. At least I'm seeing my doc tomorrow... 
+  }
+  \p{
+    Having my first complete night of sleep be from ~8 PM to ~2 AM is a bit strange. But hey, good rest is good rest. I'm not complaining. 
+  }
+  \p{
+    \em{
+      \transclude{quote-0001}
+    }
+  }
+  \p{
+    \em{ Update from my psychiatrist: }
+    We want to keep the same drug and increase the dose. 
+    It was a very low dose so far just to test the waters, and we can now experiment with more potent doses to see if my state increases. 
+    My psychiatrist is optimistic. I'm not, but that's probably just the depression speaking. 
+  }
+}
+
+% ------------------------------------------------------------------------------------ % 
