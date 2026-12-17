@@ -2,13 +2,12 @@
 \author{thibaudraymond}
 \put\transclude/numbered{false}
 
-
-\subtree{ \title{ Recent news. }
-  \transclude{logs-0004}
-  \transclude{logs-0003}
-}
+\transclude{logs-0005}
 
 \subtree{ \title{ Archive. }
+  \transclude{logs-0004}
+  \transclude{logs-0003}
   \transclude{logs-0002}
   \transclude{logs-0001}
 }
+
