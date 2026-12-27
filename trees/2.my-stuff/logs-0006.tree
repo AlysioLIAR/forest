@@ -1,0 +1,33 @@
+\date{2026-12-22T12:44:10Z}
+
+\title{Christmas week}
+\author{thibaudraymond}
+
+\parent{logs}
+\put\transclude/numbered{false}
+
+% ------------------------------------------------------------------------------------ % 
+
+\subtree{ \title{ Sunday. }
+  \p{ Kittens truly heal the soul. }
+  \p{ Will make cinnamon rolls later. Yummy! }
+  \p{ Update: The cinnamon rolls are indeed yummy. }
+}
+
+
+% ------------------------------------------------------------------------------------ % 
+
+\subtree{ \title{ Tuesday. }
+  \p{
+    Good idea for a page on my website: 
+    \em{Mindful Browsing in the Slop Era}. 
+  }
+  \p{
+    Watching a couple of very interesting videos on philosophical hygiene and the dangers of capitalism ([part 1](https://www.youtube.com/watch?v=JroilFGGMVc) and [part 2](https://www.youtube.com/watch?v=6XcRrDbVGo0)). 
+  }
+  \p{
+    Did calculations all afternoon or almost... 
+  }
+}
+
+% ------------------------------------------------------------------------------------ % 
