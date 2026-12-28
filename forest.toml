@@ -3,4 +3,4 @@ trees = ["trees"]  # The directories in which your trees are stored
 assets = ["assets"] # The directories in which your assets are stored
 home = "home"
 lang = "en" # A BCP 47 language tag, see https://developer.mozilla.org/en-US/docs/Glossary/BCP_47_language_tag
-# url ="https://www.my-great-forest.net/" # Replace this with your own domain or web storage. If you don't have one, you can use "http://localhost/"; the URL given here does not matter unless you plan to publish your forest.
+url ="https://raymond.eu.com/" # Replace this with your own domain or web storage. If you don't have one, you can use "http://localhost/"; the URL given here does not matter unless you plan to publish your forest.
