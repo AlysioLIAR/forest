@@ -1,0 +1,13 @@
+\date{2026-12-28T09:50:21Z}
+\author{thibaudraymond}
+\parent{logs}
+\put\transclude/numbered{false}
+
+% ------------------------------------------------------------------------------------ % 
+
+\subtree{ \title{ Monday. }
+  \p{ 
+    Set up a GitHub repo for this forester site, including the GitHub Pages redirection to my domain name. 
+    Am not ready to publish yet -- some of the content here should be retracted before. 
+  }
+}
