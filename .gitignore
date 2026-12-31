@@ -2,4 +2,4 @@ output/
 build/
 
 # Comment this to publish site.
-.github/workflows/deploy.yml
+# .github/workflows/deploy.yml

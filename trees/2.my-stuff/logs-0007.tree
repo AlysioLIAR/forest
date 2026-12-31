@@ -9,6 +9,18 @@
 
 % ------------------------------------------------------------------------------------ % 
 
+\subtree{ \title{ Thursday. }
+  \p{ Refactored some things, and got this site ready for upload. }
+}
+
+% ------------------------------------------------------------------------------------ % 
+
+\subtree{ \title{ Tuesday. }
+  \p{ Saw [the last Dune movie](https://en.wikipedia.org/wiki/Dune:_Part_Three). It was pretty fun, but I have some mixed feelings regarding the books. I definitely need to read those again, I don't remember them well enough. }
+}
+
+% ------------------------------------------------------------------------------------ % 
+
 \subtree{ \title{ Monday. }
   \p{ 
     Set up a GitHub repo for this forester site, including the GitHub Pages redirection to my domain name. 

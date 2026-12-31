@@ -1,37 +1,18 @@
 \date{2026-11-23T11:59:25Z}
+
 \title{Last week of november.}
 \author{thibaudraymond}
+
 \parent{logs}
 \put\transclude/numbered{false}
 
-% ------------------------------------------------------------------------------------ % 
-
-\subtree{ \title{ Friday. }
-  \p{
-    Don't you just love falling asleep around 9:30 PM and waking up at midnight? 
-    I just love falling asleep around 9:30 PM and waking up at midnight. 
-    Yummy. 
-  }
-  \p{
-    I kind of want to try to see what the Jussieu autonomous community thingy is all about. (If I manage to contact someone in there...)
-  }
-  \p{
-    I did end up going there in the end. It's pretty chill. I think they're doing a pretty great job overall. 
-    I'm getting motivated to prepare a lecture for the public university thingy.
-    I just need to find a topic and people that would be interested. Easy.
-  }  
-  \p{
-    Staying at Jussieu is actually pretty fun. Takes me back to dumb stuff I used to do when I was less old and somehow even dumber. 
-  } 
-}
 
 % ------------------------------------------------------------------------------------ % 
 
 \subtree{ \title{ Thursday. }
   \p{
     Picked my Categorical Databases notes back up. 
-    I've announced to the Phymaths friend group that I'd make a presentation at some point, 
-    so now I have some sort of peer pressure to actually make progress on this stuff. 
+    I've announced to the Phymaths friend group that I'd make a presentation at some point, so now I have some sort of peer pressure to actually make progress on this stuff. 
   }
   \p{
     I'm starting to care about messy computer things like \em{implementation details}, and \em{how hardware works}. Yuck. Oskour. 
@@ -45,8 +26,8 @@
 \subtree{ \title{ Wednesday. } 
   \p{
     I downloaded the [Search browser for Mac](https://searchbrowser.app/) today. 
-    It honestly feels pretty amazing to use. 
-    It'll probably take some time for me to really swtich from [Firefox](https://www.firefox.com/), if at all, but I honestly think it could happen down the road. 
+    It honestly feels pretty sleek to use. 
+    It'll probably take some time for me to really swtich from [Firefox](https://www.firefox.com/), if at all, but I honestly think it could be useful to me down the road. 
   }
   \p{
     Watched [this video about offline computing](https://youtu.be/1w2fXZqtFpA), and I really liked it! 
@@ -55,8 +36,12 @@
   \p{
     Écouté [cette table ronde sur les violences du 17 octobre](https://www.youtube.com/watch?v=0dRQ23hP0tY), au complet, après avoir regardé les deux clips [(( 1 ))](https://www.youtube.com/watch?v=1kHWpm2v3qU) et [(( 2 ))](https://www.youtube.com/watch?v=55AKBrCiQlA) préalablement. 
   }
-  \p{
-    Running AI locally also has the advantage of letting you use smaller + more specialized models for specialized tasks, rather than huge general-purpose behemoths. This is both more responsible in terms of training + of energy consumption to run them, but it's also a huge middle finger to the AI provider companies. Smaller tools can get very useful shit done. 
+  \subtree{ \taxon{thought}
+    \p{
+      Running AI locally also has the advantage of letting you use smaller + more specialized models for specialized tasks, rather than huge general-purpose behemoths. 
+      This is both more responsible in terms of training + of energy consumption to run them, but it's also a huge middle finger to the AI provider companies. 
+      Smaller tools can get very useful shit done. 
+    }
   }
 }
 
@@ -77,7 +62,6 @@
 \subtree{ \title{ Monday. }
   \p{
     Started thinking about ways to use LLMs that feel like they actually help me live a better life, don't make me feel extremely bad in terms of ethical / environmental concerns.
-  }
   \ul{
     \li{ 
       Using local models on local hardware will be an integral part of it no matter what, if one wants to use LLMs at all. 
@@ -88,7 +72,6 @@
       Crucially, they can do that without feeling like they suck the joy out of the learning and/or creative process; This part is non-negociable to me. 
     }
   }
-  \p{
     In particular, I'm wondering about buying a powerful desktop computer (potentially going as far as something like a M5 Max Mac Studio) so that I can run these kinds of models completely locally and privately, as well as do some other heavy-duty things I currently couldn't really do even with my MacBook Pro. 
   }
   \p{

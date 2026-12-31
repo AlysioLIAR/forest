@@ -1,7 +1,8 @@
 \date{2026-12-14T14:58:48Z}
-\title{Last week before holidays}
 
+\title{Last week before holidays}
 \author{thibaudraymond}
+
 \parent{logs}
 \put\transclude/numbered{false}
 
@@ -10,11 +11,13 @@
 \subtree{ \title{ Friday. }
   \p{
     Discovered [Tuta](https://www.tuta.com) while randomly scrolling Instagram today. 
-    I think it's pretty interesting! Might consider using it for my personal / family email + calendar management. 
+    I think it's pretty interesting! 
+    Might consider using it for my personal / family email + calendar management. 
     They lean heavily towards safety and privacy, which is very aligned with what I care about for those kinds of services. 
   }
   \p{
-    No changes as far as medication goes, for now. I just need to schedule my follow-up appointments, for some time in Januray.
+    No changes as far as medication goes, for now. 
+    I just need to schedule my follow-up appointments, for some time in Januray.
     I hope the kittens will be a good complement to my anti-depressants, because so far I've seen mild improvements at best. 
   }
 }
@@ -27,23 +30,18 @@
   }
   \p{
     Read [the most recent xkcd comic](https://xkcd.com/3338/). Feels extremely real, man. 
-    I hope I can be an early adopter of / contributor to this new web. 
+    I hope I can be an early adopter of and contributor to this new web. 
   }
   \p{
     I habe been in a pretty bad mood today. Idk why. 
   }
 }
 
-
-
 % ------------------------------------------------------------------------------------ % 
 
 \subtree{ \title{ Monday. }
   \p{ 
     I really need to get this comprehensive record of gratitude that I keep thinking about. 
-  }
-  \p{
-    I'm really greateful for Stimothy's community. 
   }
 }
 
