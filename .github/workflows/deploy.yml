@@ -31,15 +31,17 @@ jobs:
             amsmath
             amsfonts
 
-      - name: Set up OCaml (with automatic opam cache)
+      - name: Set up OCaml (with automatic opam + Forester cache)
         uses: ocaml/setup-ocaml@v3
         with:
           ocaml-compiler: "5.2"
           opam-pin: false
-
-      - name: Install Forester
-        run: opam install forester -y
-
+    
+      - name: Install Forester 6.0
+        run: |
+          opam update
+          opam install "forester>=6.0" -y
+       
       - name: Build forest
         run: opam exec -- forester build forest.toml
 
