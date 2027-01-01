@@ -9,8 +9,15 @@
 
 % ------------------------------------------------------------------------------------ % 
 
+\subtree{ \title{ Friday. }
+  \p{ Discovered the [xparse package](https://ctan.org/pkg/xparse), and more importantly that it is now part of #{\LaTeX{}} natively !! }
+}
+
+% ------------------------------------------------------------------------------------ % 
+
 \subtree{ \title{ Thursday. }
   \p{ Refactored some things, and got this site ready for upload. }
+  \p{ Having a chill new year's eve at my parents', with just them and the pets. I like this a lot. }
 }
 
 % ------------------------------------------------------------------------------------ % 
