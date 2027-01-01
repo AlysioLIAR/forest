@@ -16,19 +16,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          submodules: recursive # Required if your theme is a Git submodule
+          submodules: recursive
 
-      - name: Install TeX Live and OCaml
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y opam texlive-latex-base texlive-latex-extra texlive-fonts-recommended dvisvgm
+      - name: Install TeX Live (cached automatically)
+        uses: zauguin/install-texlive@v4
+        with:
+          # Add extra CTAN packages here if your forest uses them (e.g., tikz-cd, quiver, ebproof)
+          packages: >
+            scheme-basic
+            dvisvgm
+            standalone
+            preview
+            pgf
+            amsmath
+            amsfonts
 
-      - name: Install Forester and build
-        run: |
-          opam init --disable-sandboxing -y
-          opam install forester -y
-          eval $(opam env)
-          forester build forest.toml
+      - name: Set up OCaml (with automatic opam cache)
+        uses: ocaml/setup-ocaml@v3
+        with:
+          ocaml-compiler: "5.2"
+          opam-pin: false
+
+      - name: Install Forester
+        run: opam install forester -y
+
+      - name: Build forest
+        run: opam exec -- forester build forest.toml
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
