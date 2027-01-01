@@ -34,7 +34,7 @@ jobs:
       - name: Set up OCaml (with automatic opam + Forester cache)
         uses: ocaml/setup-ocaml@v3
         with:
-          ocaml-compiler: "5.2"
+          ocaml-compiler: "5.4"
           opam-pin: false
     
       - name: Install Forester 6.0
